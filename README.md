@@ -24,10 +24,10 @@ Currently building tools powered by AI, automation and modern web technologies. 
 
 ## Current projects
 
-- **Speeched** — private offline speech-to-text Telegram bot with AI-powered grammar correction
 - **FrameScript** — distraction-free screenplay editor with AI features
 - **ChannelFreeze** — YouTube inactive channel analyzer
-- **VintedPulse** — intelligent marketplace monitoring platform
+- **Speeched** — offline AI transcription with grammar correction
+- **VintedPulse** *(private)* — intelligent marketplace monitoring platform
 
 ---
 
