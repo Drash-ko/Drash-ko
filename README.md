@@ -25,7 +25,7 @@ Currently building tools powered by AI, automation and modern web technologies. 
 ## Current projects
 
 - **ChannelFreeze** — YouTube inactive channel analyzer
-- **AI Script Studio** — distraction-free screenplay editor with AI features
+- **FrameScript** — distraction-free screenplay editor with AI features
 - **VintedPulse** — intelligent marketplace monitoring platform
 
 ---
