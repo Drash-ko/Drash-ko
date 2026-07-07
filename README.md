@@ -42,23 +42,6 @@ Currently building tools powered by AI, automation and modern web technologies. 
 
 ---
 
-## Philosophy
-
-I don't build projects just to learn technologies.
-
-I build products that I'd actually use myself.
-
----
-
-## Principles
-
-- Build first, optimize later.
-- Keep interfaces simple.
-- Use AI to build faster, not to stop learning.
-- Focus on solving real problems instead of collecting unfinished side projects.
-
----
-
 ## Outside of coding
 
 🇵🇱 Based in Poland
