@@ -21,13 +21,17 @@ Currently building tools powered by AI, automation and modern web technologies. 
 💡 Experimental products that solve real problems
 
 ---
+## Featured projects
 
-## Current projects
-
-- **FrameScript** — distraction-free screenplay editor with AI features
-- **ChannelFreeze** — YouTube inactive channel analyzer
-- **Speeched** — offline AI transcription with grammar correction
+- **FrameScript** — AI-powered distraction-free screenplay editor
 - **VintedPulse** *(private)* — intelligent marketplace monitoring platform
+- **Speeched** — private speech-to-text Telegram Bot with AI-powered grammar correction
+- **ChannelFreeze** — YouTube inactive channel analyzer
+
+### Learning projects
+
+- **Course Platform Engine** — browser-based course platform with role-based access and Supabase integration
+- **C++ Mini Projects** — modern C++ exercises and experiments
 
 ---
 
