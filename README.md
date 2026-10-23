@@ -51,6 +51,6 @@ Currently building tools powered by AI, automation and modern web technologies. 
 
 🇵🇱 Based in Poland
 
-🎓 Future Applied Computer Science student at Jagiellonian University
+🎓 Applied Computer Science student at Jagiellonian University
 
 ☕ Constantly exploring new ideas, technologies and ways to build useful things.
